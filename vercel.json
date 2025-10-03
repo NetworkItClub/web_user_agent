@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/flag", "destination": "/api/flag" }
+  ],
+  "cleanUrls": true
+}

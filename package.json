@@ -1,0 +1,10 @@
+{
+  "name": "l4f-webagent",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "type": "commonjs",
+  "dependencies": {}
+}
